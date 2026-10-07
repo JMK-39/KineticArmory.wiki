@@ -3,7 +3,7 @@
 # Requirements
 
 - Java **17** on Forge 1.20.1, **21** on NeoForge 1.21.1, and **25** on NeoForge 26.1.2.
-- Required: matching **KineticCore 26.10.4+**, **Curios 5.10+** on Forge or **9.x** on NeoForge.
+- Required: matching **KineticCore 26.10.7+ (Forge 1.20.1; 26.10.5+ NeoForge)**, **Curios 5.10+** on Forge or **9.x** on NeoForge.
 - Optional: **KubeJS 2001.6.5+** on Forge or **2101.x** on NeoForge for set activation/deactivation scripts.
 - Install the mod and required dependencies on the server and connecting clients.
 

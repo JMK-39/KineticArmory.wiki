@@ -14,3 +14,5 @@ Combine checks using any, all, or minimum-count matching:
 | Progression | Named stage condition. |
 
 Choose conditions appropriate to the target: player input, food, and experience are not general-purpose mob triggers.
+
+Both the condition list and condition editor place Back at the upper left. The editor title scrolls beside Back, while the predicate type and parameter rows keep their existing positions as the dialog height changes.

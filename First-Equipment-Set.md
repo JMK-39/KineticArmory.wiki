@@ -10,3 +10,7 @@
 6. Add conditions, piece tiers, entity rules, and combat effects after the basic set works.
 
 F6 opens the shared hub rather than directly opening the set list. Shared editing requires server authorization.
+
+The set list and its editors use an upper-left return button, including equipment variants, piece bonuses, tips, commands, effects, and entity filters. Titles scroll beside navigation; equipment grids, lists, and input rows retain their layout. Save and return keep their existing behavior.
+
+Return buttons use white labels in English and Chinese.

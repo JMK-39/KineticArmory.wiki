@@ -4,9 +4,11 @@
 
 | Path relative to the game/server directory | Contents |
 | --- | --- |
-| `config/kineticcore/armorsets/<set-id>.json` | One set per file. |
-| `config/kineticcore/armorsets.toml` | Enable switch, potion refresh interval, synchronization, entity filter. |
-| `config/kineticcore/armorsets_client.toml` | Local tooltip preferences. |
+| `config/kineticcore/kineticarmory/armorsets/<set-id>.json` | One set per file. |
+| `config/kineticcore/kineticarmory/armorsets.toml` | Enable switch, potion refresh interval, synchronization, entity filter. |
+| `config/kineticcore/kineticarmory/armorsets_client.toml` | Local tooltip preferences. |
+
+Kinetic Armory 26.11.24 moves the TOML files and the old `config/kineticcore/armorsets/` directory into the mod folder. Each user-defined set keeps its filename. A file at the new path takes precedence, and the conflicting old file stays at its previous path.
 
 Editor saves go to the server, persist to disk, and trigger recalculation. The reload operation reloads set definitions and recalculates active sets; `syncOnReload` controls broadcasting updated definitions to clients.
 

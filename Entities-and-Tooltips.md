@@ -8,11 +8,10 @@ Sets default to **player-only**. To support other living entities, disable that 
 
 Turn on this set’s entity whitelist, find a cow and a pig, and click their preview cards. Save the filter to the set draft and reopen it to check both choices.
 
-![Enabling an equipment set’s whitelist and selecting cow and pig preview cards, then reopening the saved filter](https://raw.githubusercontent.com/wiki/JMK-39/KineticArmory/media/tutorials-20261126/en.gif)
+![Enabling an equipment set’s whitelist and selecting cow and pig preview cards, then reopening the saved filter](https://raw.githubusercontent.com/wiki/JMK-39/KineticArmory/media/bilingual-editors/KineticArmory/en.gif)
 
-#### Narrated walkthrough
+[Watch with English narration](https://raw.githubusercontent.com/wiki/JMK-39/KineticArmory/media/bilingual-editors/KineticArmory/en.mp4) · [Download English subtitles](https://raw.githubusercontent.com/wiki/JMK-39/KineticArmory/media/bilingual-editors/KineticArmory/en.srt)
 
-https://github.com/user-attachments/assets/071a3bde-e4ec-409b-bf5f-b7e8093bdab0
 
 Tooltips show requirements and bonuses using server-synchronized activation and piece counts. Authors can generate descriptions automatically or customize line layout, hide entries, override text, and write manual tips.
 

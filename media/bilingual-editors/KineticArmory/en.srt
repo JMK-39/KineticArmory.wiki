@@ -1,0 +1,15 @@
+1
+00:00:00,750 --> 00:00:03,390
+Create an equipment set and give it a name.
+
+2
+00:00:07,908 --> 00:00:11,448
+Open the entity filter and turn on the whitelist.
+
+3
+00:00:11,826 --> 00:00:16,086
+Search for a cow and a pig, then add them by clicking their cards.
+
+4
+00:00:17,529 --> 00:00:22,509
+Save and reopen the filter. Both mobs are in the set draft.
